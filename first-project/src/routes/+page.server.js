@@ -3,6 +3,6 @@ export async function load({url}){
     const membersData = await membersResponse.json();
 
     console.log(membersData)
-
+    console.log("bliep");
     return {members: membersData.data}
 }
